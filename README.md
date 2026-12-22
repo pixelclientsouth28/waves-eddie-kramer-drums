@@ -62,3 +62,4 @@ Set the output trim to match the dry signal before you audition anything. Level-
 Waves and Eddie Kramer Drums are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:ec5d574d2f -->
+
